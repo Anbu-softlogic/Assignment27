@@ -1,0 +1,26 @@
+Program:
+package Selenium;
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+public class WaitMechanism {
+
+	    public static void main(String[] args) throws Exception {
+
+	        WebDriver driver = new ChromeDriver();
+
+	        driver.get("http://uitestingplayground.com/autowait");
+
+	        // Click Apply 5s
+	        driver.findElement(By.id("applyButton")).click();
+
+	        // Wait 5 seconds
+	        Thread.sleep(5000);
+
+	        // Click Blue Button
+	        driver.findElement(By.id("target")).click();
+
+	        driver.quit();
+	    }
+	}
